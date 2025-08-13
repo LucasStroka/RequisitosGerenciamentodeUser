@@ -9,7 +9,7 @@ async function list() {
     console.log("=".repeat(70));
     
 }
-// - Listar todos Usuarios com as Informações.
+//TODO/ - Listar todos Usuarios com as Informações.
 // {id : 2, nome: 'Bob', telefone: '5678-1234', email: 'bob@example.com'},
 
 module.exports = list;

@@ -1,9 +1,10 @@
 const askQuestion = require("./askQuestion")
 const users = require("../data/users")
+const randomID = require("./randomID")
 
 async function cadastro() {
     console.log("Iniciando Cadastro...\n");
-    let id = users.length + 1
+    let id = randomID()
     let nome = await askQuestion("Digite o Nome do Usuario: ")
     let telefone = await askQuestion("Digite o Telefone do Usuario(NNNN-NNNN): ")
     let email = await askQuestion("Digite o Email do Usuario: ")
@@ -21,6 +22,6 @@ module.exports = cadastro;
 
 
 // Cadastro de Usuario
-// - Deve ser gerado um id sequencial para da usuario
-// - Deve ser adicionado o e-mail, nome e uma lista de telefones do usuário
-// - Exibir mensagem de erro em caso de e-mail duplicado
+//TODO/ - Deve ser gerado um id sequencial para da usuario
+//TODO/ - Deve ser adicionado o e-mail, nome e uma lista de telefones do usuário
+//TODO/ - Exibir mensagem de erro em caso de e-mail duplicado
