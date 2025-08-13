@@ -10,8 +10,7 @@ async function editUser() {
     let id = parseInt(await askQuestion("Selecione o ID: "))
     let indexID = 0
     for (let i = 0; i < users.length; i++) {
-        if (users[i].id == id) {indexID = (users[i].id - 1);
-        }
+        if (users[i].id == id) {indexID = i;}
     }
     let nome = await askQuestion("Digite o Nome do Usuario: ")
     let telefone = await askQuestion("Digite o Telefone do Usuario(NNNN-NNNN): ")

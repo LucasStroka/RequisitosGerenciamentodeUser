@@ -10,7 +10,7 @@ async function remove() {
     let id = parseInt(await askQuestion("Selecione o ID: "))
     let indexID = 0
     for (let i = 0; i < users.length; i++) {
-        if (users[i].id == id) {indexID = (users[i].id - 1);}
+        if (users[i].id == id) {indexID = i;}
     }
 
     let sn = await askQuestion(`\nVocê tem Certeza que Deseja Deletar este Usuario? (S/N) `)
@@ -23,3 +23,7 @@ async function remove() {
 }
 
 module.exports = remove;
+
+// Remoção de Contato
+// TODO/- Permitir remoção pelo ID
+// TODO/- Mensagem de Confirmação
